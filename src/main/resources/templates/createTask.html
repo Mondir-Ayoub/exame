@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymleaf.org" , lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ajouter Task</title>
+    <link rel="stylesheet" href="#lien cdn bootstrap">
+</head>
+<body class ="container mt-4">
+<h1>Formulaire d'ajouter un Task</h1>
+<form th:action="@{/tasks/create}" method="post" th:object="${task}">
+    <input type="hidden" th:field="*{id}">
+    <div class="mt-3">
+        <label>Titre</label>
+        <input type="titre"  id="titre" th:field="*{title}" class="form-control"/>
+    </div>
+    <button type="submit" class="mt-4 btn btn-success">ajouter</button>
+</form>
+</body>
+</html>
